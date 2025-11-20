@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e9e9e9;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.contenedor {
+    width: 700px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+.barra-botones {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.barra-botones button {
+    padding: 7px 12px;
+    border: 1px solid #777;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.barra-botones button:hover {
+    background: #ddd;
+}
+
+#texto {
+    width: 100%;
+    height: 240px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 16px;
+    resize: none;
+}
+
+.barra-estadisticas {
+    margin-top: 15px;
+    padding: 12px;
+    background: #111;
+    color: #fff;
+    border-radius: 6px;
+    white-space: pre-line;
+    min-height: 20px;
+    font-size: 14px;
+}

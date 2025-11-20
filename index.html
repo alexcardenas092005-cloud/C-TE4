@@ -1,0 +1,39 @@
+<<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editor de Texto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+   
+    <div class="barra-botones">
+        <button onclick="aplicarNegrita()">N</button>
+        <button onclick="aplicarCursiva()">C</button>
+        <button onclick="aplicarSubrayado()">S</button>
+        <button onclick="disminuirTamano()">A-</button>
+        <button onclick="aumentarTamano()">A+</button>
+
+        <button onclick="invertirTexto()">Invertir</button>
+        <button onclick="buscarPalabra()">Buscar</button>
+        <button onclick="contarCaracter()">Contar carácter</button>
+        <button onclick="agregarTexto()">Agregar texto</button>
+        <button onclick="analizarTexto()">Analizar</button>
+    </div>
+
+    <textarea id="texto" placeholder="Escribe aquí..."></textarea>
+
+    <div id="salida" class="barra-estadisticas"></div>
+
+</div>
+
+
+<script src="script.js"></script>
+<script src="acciones.js"></script>
+
+</body>
+</html>
+
